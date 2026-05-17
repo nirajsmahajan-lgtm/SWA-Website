@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWA - Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="page-content">
+
+        <!-- Hero Section -->
+        <section class="hero hero-sm" style="background-image: url('assets/hero 2.png');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-text right-align text-white">
+                    <p class="subtitle text-white">LIMITED EDITION</p>
+                    <h1 class="title-lg">EXQUISITE RITUAL</h1>
+                    <div class="hero-collab">
+                        <h2>SWA</h2>
+                        <span class="x-divider">X</span>
+                        <h2>ROSWE</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Content -->
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar">
+                    <button class="filter-btn active">All products</button>
+                    <button class="filter-btn">Candles</button>
+                    <button class="filter-btn">Reed Diffuser</button>
+                    <button class="filter-btn">Scented Candles</button>
+                    <button class="filter-btn">Wax Melts</button>
+                </div>
+
+                <div class="grid-4" id="shop-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Limited Edition Section -->
+        <section class="section bg-muted text-center">
+            <div class="container">
+                <h2 class="title-sm" style="font-family: var(--font-heading); margin-bottom: 48px;">Limited Edition</h2>
+                <div class="grid-2">
+                    <div class="product-card minimal-card" style="background:transparent; border:none;">
+                        <img src="assets/I7.png" alt="The Twins">
+                        <div class="card-info text-center" style="margin-top: 16px;">
+                            <h3 class="product-name">The Twins</h3>
+                            <p class="price" style="font-weight: 600;">Rs. 70,000.00</p>
+                        </div>
+                    </div>
+                    <div class="product-card minimal-card" style="background:transparent; border:none;">
+                        <img src="assets/I8.png" style="filter: hue-rotate(90deg);" alt="One of the Twins">
+                        <div class="card-info text-center" style="margin-top: 16px;">
+                            <h3 class="product-name">One of the Twins</h3>
+                            <p class="price" style="font-weight: 600;">Rs. 70,000.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Selling Products -->
+        <section class="section text-center">
+            <div class="container">
+                <h2 class="title-sm" style="font-family: var(--font-heading); margin-bottom: 48px;">Best Selling Products</h2>
+                <div class="grid-4" style="margin-bottom: 48px;">
+                    <div class="collection-item">
+                        <img src="assets/b1.png" alt="Diffusers">
+                        <h4 class="collection-title">DIFFUSERS</h4>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/b2.png" alt="Glass Candles">
+                        <h4 class="collection-title">GLASS CANDELS</h4>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/b3.png" alt="Incense">
+                        <h4 class="collection-title">INCENSE</h4>
+                    </div>
+                    <div class="collection-item">
+                        <img src="assets/b4.png" alt="Scented Tea Lights">
+                        <h4 class="collection-title">SCENTEED TEA LIGHTS</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

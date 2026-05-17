@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWA - Gift Sets</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="page-content">
+
+        <!-- Hero Section -->
+        <section class="hero hero-sm" style="background-image: url('assets/hero 4.png');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content text-center" style="display: flex; align-items: center; justify-content: center;">
+                <h1 class="title-lg text-white" style="letter-spacing: 0.1em; margin: 0; z-index: 2; position: relative;">GIFT SETS</h1>
+            </div>
+        </section>
+
+        <!-- Gift Sets Content -->
+        <section class="section text-center">
+            <div class="container">
+                <p class="text-muted" style="margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto; font-style: italic; font-size: 1.1rem;">
+                    Curated sets designed to create unforgettable moments. The perfect expression of luxury for your loved ones.
+                </p>
+
+                <div class="filter-bar" style="justify-content: center; margin-bottom: 60px;">
+                    <button class="filter-btn active">All Sets</button>
+                    <button class="filter-btn">Festive Edits</button>
+                    <button class="filter-btn">Corporate Gifting</button>
+                    <button class="filter-btn">Customized</button>
+                </div>
+
+                <div class="grid-3" id="gift-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

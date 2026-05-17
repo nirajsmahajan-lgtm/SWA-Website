@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWA - Product Description</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="page-content">
+
+        <div class="container" style="padding-top: 120px; padding-bottom: 80px;">
+            <div class="breadcrumb" style="margin-bottom: 40px; color: var(--color-text-muted); font-size: 0.9rem;">
+                <a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span style="color: var(--color-text-main);">Closet Freshner-White Tea</span>
+            </div>
+            
+            <div class="product-layout grid-2" style="gap: 80px;">
+                <div class="product-gallery">
+                    <div class="main-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1602249367803-0c3f59cdfb1d?q=80&w=800&auto=format&fit=crop" alt="Product" id="main-product-img">
+                    </div>
+                    <div class="thumbnail-row" style="display: flex; gap: 16px; margin-top: 24px;">
+                        <img src="https://images.unsplash.com/photo-1602249367803-0c3f59cdfb1d?q=80&w=200&auto=format&fit=crop" class="product-thumbnail active" onclick="document.getElementById('main-product-img').src=this.src; document.querySelectorAll('.product-thumbnail').forEach(el=>el.classList.remove('active')); this.classList.add('active');">
+                        <img src="https://images.unsplash.com/photo-1596431326463-bd48bf1d5dc3?q=80&w=200&auto=format&fit=crop" class="product-thumbnail" onclick="document.getElementById('main-product-img').src=this.src; document.querySelectorAll('.product-thumbnail').forEach(el=>el.classList.remove('active')); this.classList.add('active');">
+                        <img src="https://images.unsplash.com/photo-1620021316279-d3e913a52ab4?q=80&w=200&auto=format&fit=crop" class="product-thumbnail" onclick="document.getElementById('main-product-img').src=this.src; document.querySelectorAll('.product-thumbnail').forEach(el=>el.classList.remove('active')); this.classList.add('active');">
+                    </div>
+                </div>
+                
+                <div class="product-details">
+                    <h1 style="font-family: var(--font-heading); font-size: 2.5rem; margin-bottom: 16px; color: var(--color-text-main);">Closet Freshner-White Tea</h1>
+                    
+                    <div class="notes-tags">
+                        <span class="note-tag">Ginger</span>
+                        <span class="note-tag">Rosmery</span>
+                        <span class="note-tag">Musk</span>
+                    </div>
+                    
+                    <p class="price" style="font-size: 1.8rem; font-weight: 500; margin-bottom: 40px; color: var(--color-primary);">₹ 1295.00</p>
+                    
+                    <div class="product-description" style="margin-bottom: 48px; color: var(--color-text-muted); line-height: 1.8; font-size: 1.05rem;">
+                        <p>Infuse your surroundings with the calm and refreshing aroma of White Tea. A perfect blend of subtle floral notes and a warm musk base, designed to evoke tranquility and relaxation.</p>
+                    </div>
+                    
+                    <div class="quantity-selector" style="margin-bottom: 48px; display: flex; align-items: center; gap: 24px;">
+                        <span style="text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.05em; font-weight: 500; color: var(--color-text-muted);">Quantity</span>
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="document.getElementById('product-qty').value = Math.max(1, parseInt(document.getElementById('product-qty').value) - 1)">−</button>
+                            <input type="text" id="product-qty" class="qty-val" value="1" style="width: 40px; text-align: center; border: none; font-family: var(--font-body); background: transparent; padding: 0;" readonly>
+                            <button class="qty-btn" onclick="document.getElementById('product-qty').value = parseInt(document.getElementById('product-qty').value) + 1">+</button>
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons" style="display: flex; gap: 16px; margin-bottom: 48px;">
+                        <button class="btn btn-solid" style="flex: 1; padding: 1.25rem; font-size: 1rem;" onclick="addToCart('Closet Freshner-White Tea', 1295.00, 'https://images.unsplash.com/photo-1602249367803-0c3f59cdfb1d?q=80&w=200&auto=format&fit=crop', parseInt(document.getElementById('product-qty').value))">ADD TO CART</button>
+                        <button class="btn" style="padding: 0 1.5rem; display: flex; align-items: center; justify-content: center;"><i data-lucide="heart" style="width: 24px; height: 24px;"></i></button>
+                    </div>
+                    
+                    <div class="accordion" style="border-top: 1px solid var(--color-border);">
+                        <div class="accordion-item" style="padding: 24px 0; border-bottom: 1px solid var(--color-border); display: flex; justify-content: space-between; cursor: pointer;">
+                            <span style="font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-main);">Details</span>
+                            <i data-lucide="chevron-down" style="color: var(--color-text-muted);"></i>
+                        </div>
+                        <div class="accordion-item" style="padding: 24px 0; border-bottom: 1px solid var(--color-border); display: flex; justify-content: space-between; cursor: pointer;">
+                            <span style="font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-main);">Shipping & Returns</span>
+                            <i data-lucide="chevron-down" style="color: var(--color-text-muted);"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

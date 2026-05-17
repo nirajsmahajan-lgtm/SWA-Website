@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWA - Help</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="page-content">
+
+        <!-- Hero Section -->
+        <section class="hero hero-sm" style="background-image: url('assets/Rectangle 1 (1).png');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content text-center" style="display: flex; align-items: center; justify-content: center;">
+                <h1 class="title-lg text-white" style="letter-spacing: 0.1em; margin: 0; z-index: 2; position: relative;">HOW CAN WE HELP?</h1>
+            </div>
+        </section>
+
+        <!-- Help Content -->
+        <section class="section">
+            <div class="container" style="max-width: 900px;">
+                
+                <!-- Search Bar -->
+                <div class="search-container" style="margin-bottom: 80px; position: relative; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    <i data-lucide="search" style="position: absolute; left: 24px; top: 50%; transform: translateY(-50%); color: var(--color-text-muted); width: 20px; height: 20px; z-index: 2;"></i>
+                    <input type="text" placeholder="Search for answers (e.g. returns, shipping)..." class="help-search-input">
+                </div>
+
+                <div class="grid-2" style="gap: 80px;">
+                    <!-- FAQ Section -->
+                    <div class="faq-section">
+                        <h2 class="title-sm" style="margin-bottom: 32px; font-family: var(--font-heading); border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">Frequently Asked Questions</h2>
+                        
+                        <div class="accordion-item" style="margin-bottom: 32px;">
+                            <h3 style="font-size: 1.1rem; margin-bottom: 12px; font-weight: 600; color: var(--color-text-main);">Shipping Policy</h3>
+                            <p class="text-muted" style="line-height: 1.6; font-size: 0.95rem;">Orders are processed within 2-3 business days. Shipping times vary by location, typically taking 5-7 business days for domestic delivery.</p>
+                        </div>
+                        
+                        <div class="accordion-item" style="margin-bottom: 32px;">
+                            <h3 style="font-size: 1.1rem; margin-bottom: 12px; font-weight: 600; color: var(--color-text-main);">Returns & Exchanges</h3>
+                            <p class="text-muted" style="line-height: 1.6; font-size: 0.95rem;">We accept returns within 14 days of purchase for unused items in their original packaging. Please ensure the seal remains unbroken for a full refund.</p>
+                        </div>
+                        
+                        <div class="accordion-item" style="margin-bottom: 32px;">
+                            <h3 style="font-size: 1.1rem; margin-bottom: 12px; font-weight: 600; color: var(--color-text-main);">Product Care</h3>
+                            <p class="text-muted" style="line-height: 1.6; font-size: 0.95rem;">Always trim the wick to 1/4 inch before lighting. Do not burn for more than 4 hours at a time to ensure a clean, safe burn.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Section -->
+                    <div class="contact-section">
+                        <h2 class="title-sm" style="margin-bottom: 32px; font-family: var(--font-heading); border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">Contact Us</h2>
+                        
+                        <a href="mailto:support@swa-fragrances.com" style="display: block; margin-bottom: 24px;">
+                            <div class="contact-card bg-muted" style="padding: 32px; border-radius: 12px; transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);">
+                                <i data-lucide="mail" style="color: var(--color-primary); margin-bottom: 16px; width: 28px; height: 28px;"></i>
+                                <h3 style="font-size: 1.1rem; margin-bottom: 8px; font-weight: 600;">Email Support</h3>
+                                <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 16px;">Our team typically replies within 24 hours.</p>
+                                <span style="font-weight: 500; border-bottom: 1px solid var(--color-text-main); padding-bottom: 2px;">support@swa-fragrances.com</span>
+                            </div>
+                        </a>
+                        
+                        <a href="tel:+18001234567" style="display: block;">
+                            <div class="contact-card bg-muted" style="padding: 32px; border-radius: 12px; transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);">
+                                <i data-lucide="phone" style="color: var(--color-primary); margin-bottom: 16px; width: 28px; height: 28px;"></i>
+                                <h3 style="font-size: 1.1rem; margin-bottom: 8px; font-weight: 600;">Phone Support</h3>
+                                <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 16px;">Mon-Fri from 9am to 6pm IST.</p>
+                                <span style="font-weight: 500; border-bottom: 1px solid var(--color-text-main); padding-bottom: 2px;">+1 (800) 123-4567</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

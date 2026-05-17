@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWA - Shopping Cart</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="page-content">
+
+        <div class="container" style="padding-top: 120px; padding-bottom: 80px; max-width: 900px;">
+            <h1 class="title-md text-center" style="margin-bottom: 48px;">Your Cart</h1>
+            
+            <div class="cart-items" id="cart-items-container" style="min-height: 200px;">
+                <!-- Dynamically populated -->
+            </div>
+            
+            <div class="cart-summary">
+                <div style="width: 100%; max-width: 400px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
+                        <span style="font-size: 1.1rem; color: var(--color-text-muted);">Subtotal</span>
+                        <strong style="font-size: 1.5rem; color: var(--color-text-main);" id="cart-subtotal">₹ 0.00</strong>
+                    </div>
+                    <p style="color: var(--color-text-muted); margin-bottom: 32px; font-size: 0.9rem; text-align: left;">Shipping & taxes calculated at checkout.</p>
+                    <a href="checkout.html" class="btn btn-solid" id="checkout-btn" style="width: 100%; text-align: center; padding: 1.25rem; font-size: 1rem;">PROCEED TO CHECKOUT</a>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

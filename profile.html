@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWA - Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="page-content">
+
+        <!-- Hero Section -->
+        <section class="hero hero-sm" style="background-image: url('https://images.unsplash.com/photo-1612152431777-17eb48624237?q=80&w=2000&auto=format&fit=crop');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content text-center" style="display: flex; align-items: center; justify-content: center;">
+                <h1 class="title-lg text-white" style="letter-spacing: 0.1em; margin: 0; z-index: 2; position: relative;">MY ACCOUNT</h1>
+            </div>
+        </section>
+
+        <!-- Profile Content -->
+        <section class="section">
+            <div class="container">
+                <div class="grid-2" style="gap: 80px;">
+                    <!-- User Details -->
+                    <div class="profile-card">
+                        <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--color-border); padding-bottom: 24px; margin-bottom: 32px;">
+                            <h2 class="title-sm" style="margin: 0; font-family: var(--font-heading);">Profile Details</h2>
+                            <i data-lucide="user" style="color: var(--color-primary); width: 24px; height: 24px;"></i>
+                        </div>
+                        
+                        <div style="margin-bottom: 32px;">
+                            <p style="font-size: 0.85rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Name</p>
+                            <p style="font-size: 1.15rem; font-weight: 500; color: var(--color-text-main);">Eleanor Vance</p>
+                        </div>
+                        <div style="margin-bottom: 32px;">
+                            <p style="font-size: 0.85rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Email</p>
+                            <p style="font-size: 1.15rem; font-weight: 500; color: var(--color-text-main);">eleanor.vance@example.com</p>
+                        </div>
+                        <div style="margin-bottom: 48px;">
+                            <p style="font-size: 0.85rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px;">Saved Address</p>
+                            <p style="font-size: 1.05rem; color: var(--color-text-muted); line-height: 1.6;">124 Hill House Lane<br>Berkshire, MA 01237</p>
+                        </div>
+                        <button class="btn btn-solid" style="width: 100%;">EDIT PROFILE</button>
+                    </div>
+
+                    <!-- Order History -->
+                    <div class="profile-card">
+                        <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--color-border); padding-bottom: 24px; margin-bottom: 16px;">
+                            <h2 class="title-sm" style="margin: 0; font-family: var(--font-heading);">Recent Orders</h2>
+                            <i data-lucide="package" style="color: var(--color-primary); width: 24px; height: 24px;"></i>
+                        </div>
+                        
+                        <div style="padding: 24px 0; border-bottom: 1px solid var(--color-border);">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 12px; align-items: center;">
+                                <span style="font-weight: 600; font-size: 1.05rem;">#SWA-8492</span>
+                                <span style="color: var(--color-text-muted); font-size: 0.9rem;">Oct 12, 2023</span>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: 16px;">White Tea & Ginger (x2)</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 600; font-size: 1.1rem;">₹ 3000.00</span>
+                                <span style="font-size: 0.75rem; background: var(--color-bg-muted); color: var(--color-text-main); padding: 6px 16px; border-radius: 30px; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600;">Delivered</span>
+                            </div>
+                        </div>
+
+                        <div style="padding: 24px 0; margin-bottom: 24px;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 12px; align-items: center;">
+                                <span style="font-weight: 600; font-size: 1.05rem;">#SWA-7104</span>
+                                <span style="color: var(--color-text-muted); font-size: 0.9rem;">Aug 05, 2023</span>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: 16px;">The Signature Collection Gift Set</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 600; font-size: 1.1rem;">₹ 3500.00</span>
+                                <span style="font-size: 0.75rem; background: var(--color-bg-muted); color: var(--color-text-main); padding: 6px 16px; border-radius: 30px; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600;">Delivered</span>
+                            </div>
+                        </div>
+
+                        <button class="btn" style="width: 100%;">VIEW ALL ORDERS</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
